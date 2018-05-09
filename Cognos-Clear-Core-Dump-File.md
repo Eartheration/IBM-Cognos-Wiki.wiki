@@ -1,5 +1,3 @@
-# Cognos Clear Core Dump File
-
 ## Disable the Creation of Core Dump Files
 
 Core dump files are created when there is a serious problem, such as an unhandled exception or when an IBM® Cognos® process terminates abnormally. Since core dump files are big and a new one is created each time the problem recurs, you may want to disable them. You can enable core dump files again if you encounter problems that require it.
